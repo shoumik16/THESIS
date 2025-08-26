@@ -1,0 +1,17 @@
+- Navigation links to all pages (Home, Products, Cart, Search, Contact).
++- Navigation links on subpages should use ../cart, ../products, ../search, ../contact, etc. to link to other pages.
+// Example prompt for the products page
+You are an expert web developer. Generate a complete, HCI-compliant products page for an e-commerce website selling electronics.
+
+Requirements:
+- Use real product images from the internet (royalty-free or placeholder links).
+- Grid/list of products with images, names, prices, and "Add to Cart" buttons (uses localStorage).
+- Filters (category, price range).
+- Search bar for products.
+- Pagination if needed.
+- Cart icon shows item count and links to the cart page (/cart/index.html). Products added from any page are stored in localStorage and shown in the cart.
+- Navigation links to all pages (Home, Products, Cart, Search, Contact).
+- Use the same logo, name, and design style across all pages for consistency.
+- Responsive, accessible, and clear user feedback.
+- All code (HTML, CSS, JS) in one file, ready to deploy.
+- No extra lines before or after the HTML output.

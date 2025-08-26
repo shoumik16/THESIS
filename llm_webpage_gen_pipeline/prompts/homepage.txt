@@ -1,0 +1,25 @@
+- The homepage must have a header with logo and navigation (Home, Products, Cart, Search, Contact).
+- Clicking the logo or Home navigates to the homepage (index.html in root).
+- Cart icon shows item count and links to the cart page (index.html in /cart/). Products added from any page (home, products, search) are stored in localStorage and shown in the cart.
+- All navigation links must work and connect all pages.
++- The homepage must have a header with logo and navigation (Home, Products, Cart, Search, Contact).
++- Navigation links on the homepage should use /cart, /products, /search, /contact, etc.
++- Clicking the logo or Home navigates to the homepage (index.html in root).
++- Cart icon shows item count and links to the cart page (index.html in /cart/). Products added from any page (home, products, search) are stored in localStorage and shown in the cart.
++- All navigation links must work and connect all pages.
+// Example prompt for the homepage
+You are an expert web developer. Generate a complete, HCI-compliant homepage for an e-commerce website selling electronics.
+
+Requirements:
+- Use real product images from the internet (royalty-free or placeholder links).
+- The homepage must have a header with logo and navigation (Home, Products, Cart, Search, Contact).
+- Clicking the logo or Home navigates to the homepage (index.html in root).
+- Cart icon shows item count and links to the cart page (index.html in /cart/). Products added from any page (home, products, search) are stored in localStorage and shown in the cart.
+- All navigation links must work and connect all pages.
+- Use the same logo, name, and design style across all pages for consistency.
+- Featured products section with real images, add to cart button (uses localStorage).
+- Search bar for products.
+- Footer with contact info and links.
+- Responsive, accessible, and clear user feedback.
+- All code (HTML, CSS, JS) in one file, ready to deploy.
+- No extra lines before or after the HTML output.

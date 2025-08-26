@@ -1,0 +1,15 @@
+- Navigation links on subpages should use ../cart, ../products, ../search, ../contact, etc. to link to other pages.
+// Example prompt for the purchase/checkout page
+You are an expert web developer. Generate a complete, HCI-compliant checkout page for an e-commerce website selling electronics.
+
+Requirements:
+- Form for shipping and payment details.
+- List of items being purchased, loaded from localStorage and stays in sync across all pages.
+- Cart total calculation.
+- Confirm purchase button.
+- Cart icon shows item count and links to the cart page.
+- Navigation links to all pages (Home, Products, Cart, Search, Contact).
+- Use the same logo, name, and design style across all pages for consistency.
+- Responsive, accessible, and clear user feedback.
+- All code (HTML, CSS, JS) in one file, ready to deploy.
+- No extra lines before or after the HTML output.

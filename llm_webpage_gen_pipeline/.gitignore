@@ -1,0 +1,8 @@
+.env
+node_modules/
+llm_sites/
+deploy/
+*.log
+.DS_Store
+.idea/
+.vscode/
